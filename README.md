@@ -14,7 +14,7 @@
  
 ### 🌸 Sobre mim
  
-Tenho 18 anos e sou natural de São Paulo. Atualmente estou no **5º semestre** de **Análise e Desenvolvimento de Sistemas** na **Fatec Mogi das Cruzes**.
+Tenho 19 anos e sou natural de São Paulo. Atualmente estou no **5º semestre** de **Análise e Desenvolvimento de Sistemas** na **Fatec Mogi das Cruzes**.
  
 Meu foco principal é o desenvolvimento **Full-Stack**, construindo aplicações completas, do banco de dados à interface do usuário. 💻💗
  
@@ -25,7 +25,7 @@ Meu foco principal é o desenvolvimento **Full-Stack**, construindo aplicações
     </td>
     <td width="40%" align="center">
       <!-- Cole aqui o link do seu GIF atual -->
-      <img src="COLE_AQUI_O_LINK_DO_SEU_GIF" width="220"/>
+      <img src="https://i.pinimg.com/originals/77/0f/ea/770fea15b7c2ac73fa7c5c4e3b41c9e0.gif" width="220"/>
     </td>
   </tr>
 </table>
