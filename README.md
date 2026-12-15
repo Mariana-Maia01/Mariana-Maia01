@@ -38,7 +38,7 @@ Meu foco principal é o desenvolvimento **Full-Stack**, construindo aplicações
   <a href="https://www.linkedin.com/in/marianadominguezmaia">
     <img src="https://img.shields.io/badge/LinkedIn-ff85bb?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="[https://www.credly.com/users/mariana-dominguez-maia](https://www.credly.com/users/mariana-dominguez-maia-01)">
+  <a href="https://www.credly.com/users/mariana-dominguez-maia-01">
     <img src="https://img.shields.io/badge/Credly-ff9ec7?style=for-the-badge&logo=credly&logoColor=white"/>
   </a>
 </p>
